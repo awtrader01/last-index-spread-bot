@@ -1,0 +1,3 @@
+requests>=2.25
+# Only needed if ENABLE_LIGHTER = True
+# websocket-client>=1.6

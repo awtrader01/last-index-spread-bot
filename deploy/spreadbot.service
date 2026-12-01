@@ -1,0 +1,15 @@
+[Unit]
+Description=Last vs Index spread alert bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Change the paths to where you cloned the repo.
+WorkingDirectory=/opt/last-index-spread-bot
+EnvironmentFile=/opt/last-index-spread-bot/.env
+ExecStart=/usr/bin/python3 -u spread_bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
